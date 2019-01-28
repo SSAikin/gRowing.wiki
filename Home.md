@@ -24,4 +24,6 @@ The current avaiable modules are:
 
 > Tooltip
 
+> Notify
+
 But relax, more are coming
