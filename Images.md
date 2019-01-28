@@ -13,4 +13,10 @@ Yes, you can use them together
 	</div>
 </div>
 ```
-The ideia here is an round image, 30x30, when hover has an overlay indicating that can be changed
+The ideia here is an round image, 30x30, when hover has an overlay indicating that can be changed;
+image-icon is used to be clicked, one use is
+```javascript
+$(".image-icon").on('click', function(){
+	$(this).modal({image: true});
+});
+```
