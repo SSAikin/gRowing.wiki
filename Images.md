@@ -20,3 +20,12 @@ $(".image-icon").on('click', function(){
 	$(this).modal({image: true});
 });
 ```
+or
+```javascript
+document.getElementById("my-image-icon").addEventListener("click", function() {
+	const image = new Modal({
+		image: true,
+		content: this
+	});
+});
+```
