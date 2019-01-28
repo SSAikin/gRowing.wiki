@@ -21,3 +21,5 @@ we have:
 
 }
 ```
+the n represent the size of the view width, the same apply to ```h-n```
+to make squares we use ``` sqr-n ``` n represent the size of the view height
