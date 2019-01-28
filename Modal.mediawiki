@@ -1,0 +1,26 @@
+All right, this is the begining of all, i start the framework here, so has many functionalities;
+Here we dont use autoExecute, we use autoOpen, that mean that when you instantiate the class the model will open.
+The rest of informations is pretty intuitive, and the possible options are lsited bellow;
+when is form or an image, set the respective option to true, trust me;
+
+```javascripts
+autoOpen: false,
+className: 'fade-n-drop',
+closeButton: true,
+closeButtonClass: 'close-btn',
+content: "",
+maxWidth: 600,
+minWidth: 280,
+overlay: true,
+form: false,
+image: false
+```
+Exemple:
+```javascript
+document.getElementById("trigger").addEventListener("click", function() {
+	const form = new Modal({
+		form: true,
+		content: document.getElementById("content")
+	});
+});
+```
