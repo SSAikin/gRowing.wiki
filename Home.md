@@ -22,4 +22,6 @@ The current avaiable modules are:
 
 > Tables
 
+> Tooltip
+
 But relax, more are coming
